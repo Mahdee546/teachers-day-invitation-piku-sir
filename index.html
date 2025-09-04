@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regression to Inspiration - Teacher's Day Celebration</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Surprise Loading Screen -->
+        <div class="surprise-screen" id="surpriseScreen">
+            <div class="loading-content">
+                <div class="regression-loader">
+                    <div class="data-point" style="--delay: 0s"></div>
+                    <div class="data-point" style="--delay: 0.2s"></div>
+                    <div class="data-point" style="--delay: 0.4s"></div>
+                    <div class="data-point" style="--delay: 0.6s"></div>
+                    <div class="data-point" style="--delay: 0.8s"></div>
+                    <div class="connecting-line"></div>
+                </div>
+                <h1 class="loading-title">Calculating Inspiration...</h1>
+                <p class="loading-subtitle">Preparing something special for you</p>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <button class="reveal-btn" id="revealBtn" style="opacity: 0;">Enter the Celebration</button>
+            </div>
+            <div class="floating-equations">
+                <div class="equation">y = mx + b</div>
+                <div class="equation">R² = 0.99</div>
+                <div class="equation">∑(yi - ŷi)²</div>
+                <div class="equation">β₀ + β₁x</div>
+                <div class="equation">σ²</div>
+            </div>
+        </div>
+
+        <!-- Main Invitation -->
+        <div class="invitation-card" id="invitationCard">
+            <div class="curved-background">
+                <div class="curve curve-top"></div>
+                <div class="curve curve-bottom"></div>
+            </div>
+            
+            <div class="content-wrapper">
+                <header class="invitation-header">
+                    <h1 class="main-title">
+                        <span class="title-line">Regression to</span>
+                        <span class="title-line emphasis">Inspiration</span>
+                    </h1>
+                    <p class="subtitle">
+                        Through every variable in our lives, your guidance is the line that leads us forward.
+                    </p>
+                </header>
+
+                <div class="regression-chart-container">
+                    <svg class="regression-chart" viewBox="0 0 300 200" id="regressionChart">
+                        <defs>
+                            <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#2C5F5D;stop-opacity:1"/>
+                                <stop offset="100%" style="stop-color:#8B4B6B;stop-opacity:1"/>
+                            </linearGradient>
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                                <feMerge> 
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        
+                        <!-- Axes -->
+                        <line class="axis" x1="30" y1="170" x2="270" y2="170" stroke="#2C5F5D" stroke-width="2" opacity="0"/>
+                        <line class="axis" x1="30" y1="170" x2="30" y2="30" stroke="#2C5F5D" stroke-width="2" opacity="0"/>
+                        
+                        <!-- Grid lines -->
+                        <g class="grid" opacity="0">
+                            <line x1="80" y1="170" x2="80" y2="30" stroke="#2C5F5D" stroke-width="0.5" opacity="0.3"/>
+                            <line x1="130" y1="170" x2="130" y2="30" stroke="#2C5F5D" stroke-width="0.5" opacity="0.3"/>
+                            <line x1="180" y1="170" x2="180" y2="30" stroke="#2C5F5D" stroke-width="0.5" opacity="0.3"/>
+                            <line x1="230" y1="170" x2="230" y2="30" stroke="#2C5F5D" stroke-width="0.5" opacity="0.3"/>
+                            
+                            <line x1="30" y1="140" x2="270" y2="140" stroke="#2C5F5D" stroke-width="0.5" opacity="0.3"/>
+                            <line x1="30" y1="110" x2="270" y2="110" stroke="#2C5F5D" stroke-width="0.5" opacity="0.3"/>
+                            <line x1="30" y1="80" x2="270" y2="80" stroke="#2C5F5D" stroke-width="0.5" opacity="0.3"/>
+                        </g>
+                        
+                        <!-- Data points -->
+                        <circle class="data-point-chart" cx="60" cy="150" r="4" fill="#8B4B6B" opacity="0"/>
+                        <circle class="data-point-chart" cx="100" cy="130" r="4" fill="#8B4B6B" opacity="0"/>
+                        <circle class="data-point-chart" cx="140" cy="100" r="4" fill="#8B4B6B" opacity="0"/>
+                        <circle class="data-point-chart" cx="180" cy="80" r="4" fill="#8B4B6B" opacity="0"/>
+                        <circle class="data-point-chart" cx="220" cy="60" r="4" fill="#8B4B6B" opacity="0"/>
+                        
+                        <!-- Regression line -->
+                        <line class="regression-line" x1="50" y1="160" x2="240" y2="50" 
+                              stroke="url(#lineGradient)" stroke-width="3" 
+                              stroke-dasharray="300" stroke-dashoffset="300" filter="url(#glow)"/>
+                        
+                        <!-- R-squared text -->
+                        <text class="r-squared" x="200" y="120" fill="#2C5F5D" font-size="14" font-weight="600" opacity="0">R² = 0.99</text>
+                    </svg>
+                </div>
+
+                <div class="professor-section">
+                    <h2 class="professor-name">Priom Seal</h2>
+                    <p class="professor-title">
+                        Assistant Professor,<br>
+                        Department of Statistics
+                    </p>
+                </div>
+
+                <div class="event-details">
+                    <div class="event-info-card">
+                        <div class="detail-item">
+                            <span class="detail-label">Date & Time:</span>
+                            <span class="detail-value">5th September at 11:30 am</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Venue:</span>
+                            <span class="detail-value venue-highlight">NB103</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="interaction-section">
+                    <button class="celebrate-btn" id="celebrateBtn">
+                        <span class="btn-text">Join the Celebration</span>
+                        <div class="btn-sparkle"></div>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success Modal -->
+        <div class="modal" id="successModal">
+            <div class="modal-backdrop"></div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>🎉 Celebration Confirmed! 🎉</h3>
+                    <button class="modal-close" id="modalClose">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="success-animation">
+                        <div class="check-mark">
+                            <div class="check-mark-circle"></div>
+                            <div class="check-mark-stem"></div>
+                            <div class="check-mark-kick"></div>
+                        </div>
+                    </div>
+                    <p>Thank you for joining us in celebrating our inspiring teacher!</p>
+                    <div class="celebration-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">∞</span>
+                            <span class="stat-label">Inspiration</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Dedication</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">1</span>
+                            <span class="stat-label">Amazing Teacher</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
